@@ -22,3 +22,15 @@ Files:
 
 Author: 
 B.Tech IT Student
+
+Updated Features: 
+- Extracted quotes from multiple website pages.
+- Collected author names.
+- Extracted quote tags.
+- Used pagination to navigate through multiple pages.
+- Stored the extracted data in a CSV dataset.
+
+Libraries Used: 
+- Requests
+- BeautifulSoup
+- Pandas
